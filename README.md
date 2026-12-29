@@ -1,15 +1,14 @@
 # Hi, I'm Devansh Pandey
 
-### Computer Engineering Student | Backend Development | Cloud & Distributed Systems
+### Computer Engineering Student | Backend, Cloud & Distributed Systems
 
-I'm a Computer Engineering student at **Dwarkadas J. Sanghvi College of Engineering, Mumbai**, interested in building reliable backend systems, scalable APIs, and cloud-native applications.
+I'm a Computer Engineering student at **Dwarkadas J. Sanghvi College of Engineering, Mumbai**, focused on building reliable backend services, scalable APIs, and cloud-native infrastructure.
 
-- Building backend services, APIs, and full-stack applications.
-- Learning **Go, distributed systems, cloud infrastructure, and DevOps**.
-- Working with Java, Spring Boot, Python, FastAPI, and SQL databases.
-- Exploring Docker, CI/CD, and Microsoft Azure.
-- Interested in software engineering, backend infrastructure, and system design.
-- Reach me through [GitHub](https://github.com/dkp1357), [Email](mailto:devanshpandey170405@gmail.com).
+- Building backend systems, distributed services, and full-stack applications.
+- Working with **Java (Spring Boot)**, **Python (FastAPI)**, **Go**, and **SQL**.
+- Exploring **AWS, Terraform, Docker, CI/CD, and applied AI / agentic AI workflows**.
+- Interested in backend infrastructure, DevOps, system design, and cloud security.
+- Reach me via [GitHub](https://github.com/dkp1357) or [Email](mailto:devanshpandey170405@gmail.com).
 
 ---
 
@@ -30,39 +29,51 @@ I'm a Computer Engineering student at **Dwarkadas J. Sanghvi College of Engineer
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
-**Tools & Infrastructure**
+**Cloud, DevOps & Infrastructure**
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-<!-- ![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white) -->
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
 
 ## Featured Projects
 
+### [Online Clipboard](https://github.com/dkp1357/onlineclipboard-practice)
+A full-stack clipboard web application deployed with production-style cloud infrastructure and Infrastructure as Code.
+
+- Spring Boot backend paired with a Next.js static frontend.
+- Provisioned on **AWS ECS (EC2 launch type)** with Auto Scaling Groups, ALB, ECR, RDS PostgreSQL, S3, and IAM in `ap-south-1`.
+- Automated deployments via **Terraform** and **GitHub Actions OIDC**.
+
+**Stack:** Java · Spring Boot · Next.js · AWS · Terraform · Docker · PostgreSQL · GitHub Actions
+
+### [Eval & Observability Harness](https://github.com/dkp1357/eval-obs-harness-prac)
+An evaluation and observability harness built for testing, monitoring, and analyzing backend and AI/agentic workflows.
+
+- Designed for structured evaluation runs, telemetry tracking, and debugging pipeline behavior.
+
+**Stack:** Python · Evaluation Pipelines · Observability
+
 ### [Happening Board](https://github.com/dkp1357/happening-board)
-A full-stack application for discovering and tracking events and happenings.
+A real-time event and conflict monitoring web application.
 
-- Next.js frontend with a FastAPI backend.
-- Data ingestion using GDELT.
-- Automated scheduled ingestion workflows with GitHub Actions.
-- Deployment and infrastructure experimentation.
+- Automated ingestion of **GDELT** event feeds via scheduled GitHub Actions workflows.
+- FastAPI backend with PostgreSQL persistence, Redis, and Groq AI enrichment.
 
-**Stack:** Next.js · Python · FastAPI · Docker · PostgreSQL · GitHub Actions
+**Stack:** Next.js · Python · FastAPI · PostgreSQL · Redis · Docker · GitHub Actions
 
 ### [URL Shortener](https://github.com/dkp1357/url-shortener-golang-practice)
-A URL-shortening service exploring API development and backend fundamentals.
+A backend URL-shortening service exploring API design, concurrency, and rate limiting.
 
-**Stack:** Go · REST APIs
+- PostgreSQL persistence with **Redis sliding-window rate limiting**.
 
-### [Relay Group Chat](https://github.com/dkp1357/relay-group-chat)
-A group-chat application focused on communication between multiple users.
-
-**Stack:** Check the repository for implementation details.
+**Stack:** Go · PostgreSQL · Redis · REST APIs
 
 ---
-<!-- 
+<!--
 ## GitHub Stats
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dkp1357&show_icons=true&hide_border=true&theme=transparent)
@@ -71,4 +82,4 @@ A group-chat application focused on communication between multiple users.
 
 --- -->
 
-*Building, learning, and improving one project at a time.*
+*Building, learning, and shipping one system at a time.*
